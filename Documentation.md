@@ -1,0 +1,1 @@
+Welcome to the Ti.Bluetooth Wiki! This list of pages should help you getting to know the platform-specific API's to get started ASAP. Please feel free to contribute to this wiki by writing up new docs and fix possible typos.
