@@ -1,10 +1,11 @@
-### Supported API's
+### API's
 * [CentralManager](#centralmanager)
 * [PeripheralManager](#peripheralmanager)
 * [Central](#central)
 * [Characteristic](#characteristic)
 * [Descriptor](#descriptor)
 * [Service](#service)
+* [Constants] (#constants)
 
 -
 ### `CentralManager`
@@ -105,34 +106,23 @@
 * `descriptors` ([Descriptor])
 * `value` (Ti.Blob)
 
-#### Events
-(To be documented)
-
 -
 
 ### `Descriptor`
 
-#### Methods
-(To be documented)
-
 #### Properties
-(To be documented)
-
-#### Events
-(To be documented)
+* `characteristic` (Characteristic)
+* `value` (Mixed)
 
 -
 
 ### `Service`
 
-#### Methods
-(To be documented)
-
 #### Properties
-(To be documented)
-
-#### Events
-(To be documented)
+* `isPrimary` (Boolean)
+* `peripheral` (Peripheral)
+* `includedServices` ([String])
+* `characteristics` ([Characteristic])
 
 --
 
