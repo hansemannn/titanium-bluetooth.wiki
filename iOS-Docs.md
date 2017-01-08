@@ -1,22 +1,35 @@
+### Supported API's
+* [CentralManager](#centralmanager)
+* [PeripheralManager](#peripheralmanager)
+* [Central](#central)
+* [Characteristic](#characteristic)
+* [Descriptor](#descriptor)
+* [Service](#service)
+
 -
 ### `CentralManager`
 
 #### Methods
 * `isScanning()`
 * `startScan()`
-* `startScanWithServices([Array])`
+* `startScanWithServices([String])`
+  * [String]: Required - Array of UUID-Strings
 * `stopScan()`
+* `connectPeripheral(Peripheral, Object)`
+  * Peripheral: Required
+  * Object: Optional - `notifyOnConnection`, `notifyOnDisconnection`, `notifyOnNotification` 
+* `cancelPeripheralConnection(Peripheral)`
+  * Peripheral: Required
 
 #### Properties
-(To be documented)
+* `state` (`MANAGER_STATE_*`)
 
 #### Events
 * `didUpdateState`
+* `willRestoreState`
 * `didDiscoverPeripheral`
 * `didConnectPeripheral`
-* `didDiscoverServices`
-* `didDiscoverCharacteristicsForService`
-* `didUpdateValueForCharacteristic`
+* `didFailToConnectPeripheral`
 
 -
 
