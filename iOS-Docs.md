@@ -9,6 +9,11 @@
 -
 ### `CentralManager`
 
+#### Createable
+* `createCentralManager(args)`
+  * `showPowerAlert` (Boolean)
+  * `restoreIdentifier`(String)
+
 #### Methods
 * `isScanning()`
 * `startScan()`
@@ -37,6 +42,11 @@
 -
 
 ### `PeripheralManager`
+
+#### Createable
+* `createPeripheralManager(args)`
+  * `showPowerAlert` (Boolean)
+  * `restoreIdentifier`(String)
 
 #### Methods
 * `isAdvertising`
@@ -81,7 +91,7 @@
 
 ### `Characteristic`
 
-#### Generable
+#### Createable
 * `createCharacteristic(args)`
   * `uuid` (String)
   * `properties`(`CHARACTERISTIC_PROPERTY_*`)
