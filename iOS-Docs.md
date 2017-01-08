@@ -12,14 +12,17 @@
 #### Methods
 * `isScanning()`
 * `startScan()`
-* `startScanWithServices([String])`
-  * [String]: Required - Array of UUID-Strings
+* `startScanWithServices(services)`
+  * services ([String]): Required - Array of Service-UUID
 * `stopScan()`
-* `connectPeripheral(Peripheral, Object)`
-  * Peripheral: Required
-  * Object: Optional - `notifyOnConnection`, `notifyOnDisconnection`, `notifyOnNotification` 
-* `cancelPeripheralConnection(Peripheral)`
-  * Peripheral: Required
+* `connectPeripheral(peripheral, options)`
+  * peripheral (Peripheral): Required
+  * options (Object): Optional
+    * `notifyOnConnection` (Boolean)
+    * `notifyOnDisconnection` (Boolean) 
+    * `notifyOnNotification` (Boolean) 
+* `cancelPeripheralConnection(peripheral)`
+  * peripheral (Peripheral): Required
 
 #### Properties
 * `state` (`MANAGER_STATE_*`)
@@ -36,13 +39,35 @@
 ### `PeripheralManager`
 
 #### Methods
-(To be documented)
+* `isAdvertising`
+* `startAdvertising`
+* `stopAdvertising`
+* `setDesiredConnectionLatencyForCentral(latency, central)`
+  * latency (Number): Required
+  * central (Central): Required
+* `addService(service)`
+  * service (Service): Required
+* `removeService(service)`
+  * service (Service): Required
+* `removeAllServices`
+* `updateValueForCharacteristicOnSubscribedCentrals(value, characteristic, subscribedCentrals)`
+  * value (Ti.Blob): Required
+  * characteristic (Characteristic): Required
+  * subscribedCentrals ([String]): Required - Array of Central-UUID's
 
 #### Properties
-(To be documented)
+* `state` (`MANAGER_STATE_*`)
 
 #### Events
-(To be documented)
+* `didUpdateState`
+* `willRestoreState`
+* `didStartAdvertising`
+* `didAddService`
+* `didSubscribeToCharacteristic`
+* `didUnsubscribeFromCharacteristic`
+* `didReceiveReadRequest`
+* `didReceiveWriteRequests`
+* `readyToUpdateSubscribers`
 
 -
 
