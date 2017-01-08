@@ -73,24 +73,27 @@
 
 ### `Central`
 
-#### Methods
-(To be documented)
-
 #### Properties
-(To be documented)
-
-#### Events
-(To be documented)
+* `maximumUpdateValueLength` (Number)
+* `identifier` (String)
 
 -
 
 ### `Characteristic`
 
-#### Methods
-(To be documented)
+#### Generable
+* `createCharacteristic(args)`
+  * `uuid` (String)
+  * `properties`(`CHARACTERISTIC_PROPERTY_*`)
+  * `value`(Ti.Blob)
+  * `permissions`(`ATTRIBUTE_PERMISSIONS_*`)
 
 #### Properties
-(To be documented)
+* `service` (Service)
+* `properties` (`CHARACTERISTIC_PROPERTY_*`)
+* `isNotifying` (Boolean)
+* `descriptors` ([Descriptor])
+* `value` (Ti.Blob)
 
 #### Events
 (To be documented)
@@ -166,3 +169,7 @@
 * `CHARACTERISTIC_PROPERTY_EXTENDED_PROPERTIES` _(int)_
 * `CHARACTERISTIC_PROPERTY_NOTIFY_ENCRYPTION_REQUIRED` _(int)_
 * `CHARACTERISTIC_PROPERTY_INDICATE_ENCRYPTION_REQUIRED` _(int)_
+* `ATTRIBUTE_PERMISSIONS_READABLE` _(int)_
+* `ATTRIBUTE_PERMISSIONS_WRITEABLE` _(int)_
+* `ATTRIBUTE_PERMISSIONS_READ_ENCRYPTION_REQUIRED` _(int)_
+* `ATTRIBUTE_PERMISSIONS_WRITE_ENCRYPTION_REQUIRED` _(int)_
