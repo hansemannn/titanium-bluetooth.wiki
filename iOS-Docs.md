@@ -124,7 +124,7 @@
 * `discoverIncludedServicesForService(includedServices, service`)
   * includedServices ([Service])
   * service (Service)
-* `discoverCharacteristicsForService(characteristics, service)`
+* `discoverCharacteristicsForService(args)`
   * characteristics ([Characteristic])
   * service (Service)
 * `readValueForCharacteristic(characteristic)`
