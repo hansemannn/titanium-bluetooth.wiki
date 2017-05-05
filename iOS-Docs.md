@@ -4,6 +4,7 @@
 * [Central](#central)
 * [Characteristic](#characteristic)
 * [Descriptor](#descriptor)
+* [Peripheral](#peripheral)
 * [Service](#service)
 * [Constants](#constants)
 
@@ -40,7 +41,7 @@
 * `didConnectPeripheral`
 * `didFailToConnectPeripheral`
 
--
+---
 
 ### `PeripheralManager`
 
@@ -80,7 +81,7 @@
 * `didReceiveWriteRequests`
 * `readyToUpdateSubscribers`
 
--
+---
 
 ### `Central`
 
@@ -88,7 +89,7 @@
 * `maximumUpdateValueLength` (Number)
 * `identifier` (String)
 
--
+---
 
 ### `Characteristic`
 
@@ -106,7 +107,7 @@
 * `descriptors` ([Descriptor])
 * `value` (Ti.Blob)
 
--
+---
 
 ### `Descriptor`
 
@@ -114,7 +115,33 @@
 * `characteristic` (Characteristic)
 * `value` (Mixed)
 
--
+### `Peripheral`
+
+#### Methods
+* `readRSSI`
+* `discoverServices`
+* `discoverIncludedServicesForService`
+* `discoverCharacteristicsForService`
+* `readValueForCharacteristic`
+* `maximumWriteValueLengthForType`
+* `writeValueForCharacteristicWithType`
+* `setNotifyValueForCharacteristic`
+* `discoverDescriptorsForCharacteristic`
+* `readValueForDescriptor`
+* `writeValueForDescriptor`
+
+#### Properties
+* `name`
+* `rssi`
+* `state`
+* `services`
+
+#### Events
+* `didDiscoverServices`
+* `didDiscoverCharacteristicsForService`
+* `didUpdateValueForCharacteristic`
+
+---
 
 ### `Service`
 
@@ -124,7 +151,7 @@
 * `includedServices` ([String])
 * `characteristics` ([Characteristic])
 
---
+---
 
 ## Constants
 * `MANAGER_STATE_UNKNOWN` _(int)_
