@@ -118,17 +118,33 @@
 ### `Peripheral`
 
 #### Methods
-* `readRSSI`
-* `discoverServices`
-* `discoverIncludedServicesForService`
-* `discoverCharacteristicsForService`
-* `readValueForCharacteristic`
-* `maximumWriteValueLengthForType`
-* `writeValueForCharacteristicWithType`
-* `setNotifyValueForCharacteristic`
+* `readRSSI()`
+* `discoverServices(uuids)`
+  * uuids ([String])
+* `discoverIncludedServicesForService(includedServices, service`)
+  * includedServices ([Service])
+  * service (Service)
+* `discoverCharacteristicsForService(characteristics, service)`
+  * characteristics ([Characteristic])
+  * service (Service)
+* `readValueForCharacteristic(characteristic)`
+  * characteristic (Characteristic)
+* `maximumWriteValueLengthForType(type)`
+  * type (`CHARACTERISTIC_WRITE_*`)
+* `writeValueForCharacteristicWithType(value, characteristic, type)`
+  * value (Ti.Blob)
+  * characteristic (Characteristic)
+  * type (`CHARACTERISTIC_WRITE_*`)
+* `setNotifyValueForCharacteristic(enabled, characteristic)`
+  * enabled (Boolean)
+  * characteristic (Characteristic)
 * `discoverDescriptorsForCharacteristic`
-* `readValueForDescriptor`
-* `writeValueForDescriptor`
+  * characteristic (Characteristic)
+* `readValueForDescriptor(descriptor)`
+  * descriptor (Descriptor)
+* `writeValueForDescriptor(value, descriptor)`
+  * value (Ti.Blob)
+  * descriptor (Descriptor)
 
 #### Properties
 * `name`
@@ -196,6 +212,8 @@
 * `CHARACTERISTIC_PROPERTY_EXTENDED_PROPERTIES` _(int)_
 * `CHARACTERISTIC_PROPERTY_NOTIFY_ENCRYPTION_REQUIRED` _(int)_
 * `CHARACTERISTIC_PROPERTY_INDICATE_ENCRYPTION_REQUIRED` _(int)_
+* `CHARACTERISTIC_WRITE_WITH_RESPONSE` _(int)_
+* `CHARACTERISTIC_WRITE_WITHOUT_RESPONSE` _(int)_
 * `ATTRIBUTE_PERMISSIONS_READABLE` _(int)_
 * `ATTRIBUTE_PERMISSIONS_WRITEABLE` _(int)_
 * `ATTRIBUTE_PERMISSIONS_READ_ENCRYPTION_REQUIRED` _(int)_
