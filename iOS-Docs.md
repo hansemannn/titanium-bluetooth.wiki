@@ -5,7 +5,7 @@
 * [Characteristic](#characteristic)
 * [Descriptor](#descriptor)
 * [Service](#service)
-* [Constants] (#constants)
+* [Constants](#constants)
 
 -
 ### `CentralManager`
