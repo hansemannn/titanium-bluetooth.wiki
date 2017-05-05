@@ -7,7 +7,7 @@
 * [Service](#service)
 * [Constants](#constants)
 
--
+---
 ### `CentralManager`
 
 #### Createable
