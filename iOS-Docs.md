@@ -52,7 +52,9 @@
 
 #### Methods
 * `isAdvertising`
-* `startAdvertising(args) (Object - 'localName' (String), 'serviceUUIDs' (Array))`
+* `startAdvertising(args) (Object)
+  * localName (String): Optional
+  * serviceUUIDs ([String]): String
 * `stopAdvertising`
 * `setDesiredConnectionLatencyForCentral(latency, central)`
   * latency (Number): Required
