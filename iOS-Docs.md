@@ -52,7 +52,7 @@
 
 #### Methods
 * `isAdvertising`
-* `startAdvertising`
+* `startAdvertising(args) (Object - 'localName' (String), 'serviceUUIDs' (Array))`
 * `stopAdvertising`
 * `setDesiredConnectionLatencyForCentral(latency, central)`
   * latency (Number): Required
@@ -156,6 +156,7 @@
 * `didDiscoverServices`
 * `didDiscoverCharacteristicsForService`
 * `didUpdateValueForCharacteristic`
+* `didWriteValueForCharacteristic `
 
 ---
 
