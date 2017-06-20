@@ -108,6 +108,7 @@
 * `isNotifying` (Boolean)
 * `descriptors` ([Descriptor])
 * `value` (Ti.Blob)
+* `uuid` (String)
 
 ---
 
@@ -169,6 +170,7 @@
 * `peripheral` (Peripheral)
 * `includedServices` ([String])
 * `characteristics` ([Characteristic])
+* `uuid` (String)
 
 ---
 
