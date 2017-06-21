@@ -30,6 +30,10 @@
     * `notifyOnNotification` (Boolean) 
 * `cancelPeripheralConnection(peripheral)`
   * peripheral (Peripheral): Required
+* `retrievePeripheralsWithIdentifiers(identifiers)`
+  * identifiers ([String]): Optional
+* `retrieveConnectedPeripheralsWithServices(serviceUUIDs)`
+  * serviceUUIDs ([String]): Optional
 
 #### Properties
 * `state` (`MANAGER_STATE_*`)
